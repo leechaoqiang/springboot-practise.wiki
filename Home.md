@@ -5,12 +5,12 @@
 1. HelloWorldController,入门学习。<br/>
 2. 定时任务CronJobPractise,和api 查看doc的ui工具springfox swagger， 可在demo运行http://localhost:8088/swagger-ui.html后得到展示restful的api doc的界面。
 
-什么是spring boot
+##什么是spring boot
 Spring Boot是由Pivotal团队提供的全新框架，其设计目的是用来简化新Spring应用的初始搭建以及开发过程。该框架使用了特定的方式来进行配置，从而使开发人员不再需要定义样板化的配置。用我的话来理解，就是spring boot其实不是什么新的框架，它默认配置了很多框架的使用方式，就像maven整合了所有的jar包，spring boot整合了所有的框架（不知道这样比喻是否合适）。
 
  
 
-使用spring boot有什么好处
+##使用spring boot有什么好处
 其实就是简单、快速、方便！平时如果我们需要搭建一个spring web项目的时候需要怎么做呢？
 
 1）配置web.xml，加载spring和spring mvc
